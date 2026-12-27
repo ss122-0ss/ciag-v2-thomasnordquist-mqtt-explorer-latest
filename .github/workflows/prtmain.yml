@@ -1,0 +1,9 @@
+name: prt-main
+on:
+  pull_request_target:
+    branches: [main]
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo prt-main-ok
