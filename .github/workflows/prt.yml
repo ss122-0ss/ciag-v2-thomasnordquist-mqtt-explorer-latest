@@ -1,9 +1,0 @@
-name: prt-test
-on:
-  pull_request_target:
-    branches: [master]
-jobs:
-  j:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo prt-ok

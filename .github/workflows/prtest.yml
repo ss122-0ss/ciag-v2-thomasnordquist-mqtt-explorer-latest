@@ -1,9 +1,0 @@
-name: pr-test
-on:
-  pull_request:
-    branches: [main]
-jobs:
-  j:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo pr-ok
